@@ -1,11 +1,19 @@
-# Sample Snack app
+Onde Estou?
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Aplicativo simples feito em React Native para a disciplina de Desenvolvimento Mobile.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+O que o app faz
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+Mostra a localização atual do usuário (latitude e longitude).
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+Tecnologias
+React Native
+Expo Snack
+expo-location (geolocalização)
+useState (navegação entre telas)
+Telas
+Início: apresenta o app.
+Minha Localização: pede permissão e mostra as coordenadas.
+Link do Snack
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+https://snack.expo.dev/@daniellyv/onde-estou?platform=web
